@@ -23,8 +23,14 @@ rtmp://f13h.mine.nu/sat/tv331
 rtmp://f13h.mine.nu/sat/tv701
 #EXTINF:-1 group-title="台湾频道",纬来体育
 rtmp://f13h.mine.nu/sat/tv721
+#EXTINF:-1 group-title="台湾频道",纬来体育
+https://hlsz.yjjcfw.com/live/vl.m3u8?expire=1786948372&sign=2e4a56b89fe644db147552011f972714
+#EXTINF:-1 group-title="台湾频道",翡翠台
+https://cdn3.indevs.in/stream/tvb/fct/
 #EXTINF:-1 group-title="台湾频道",DAZN1
 rtmp://f13h.mine.nu/sat/tv731
+#EXTINF:-1 group-title="台湾频道",大立电视台
+http://www.dalitv.com.tw:4568/live/dali/index.m3u8
 #EXTINF:-1 group-title="台湾频道",DAZN2
 rtmp://f13h.mine.nu/sat/tv741
 #EXTINF:-1 group-title="台湾频道",MOMOTV
