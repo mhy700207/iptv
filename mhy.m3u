@@ -1,14 +1,4 @@
 #EXTM3U
-#EXTINF:-1 group-title="台湾频道",重温经典
-https://cc.123.rr.kg/163189/cwjd
-#EXTINF:-1 group-title="台湾频道",凤凰资讯
-https://cc.123.rr.kg/163189/fhzx
-#EXTINF:-1 group-title="台湾频道",凤凰中文
-https://cc.123.rr.kg/163189/fhzw
-#EXTINF:-1 group-title="台湾频道",凤凰香港
-https://cc.123.rr.kg/163189/fhhk
-#EXTINF:-1 group-title="台湾频道",TVB1
-https://cc.123.rr.kg/163189/tvb1
 #EXTINF:-1 group-title=河南联通,CCTV-1 1M 576
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227128/index.m3u8?fmt=ts2hls
 #EXTINF:-1 group-title=河南联通,CCTV-1 4M 576
